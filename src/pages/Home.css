@@ -2,6 +2,7 @@
   display: flex;
   flex-direction: column;
   gap: 2.5rem;
+  width: 100%;
 }
 
 .home-hero {
@@ -389,16 +390,18 @@
   width: 100%;
   max-width: 480px;
   margin-left: auto;
+  isolation: isolate;
 }
 
 .home-about-image-glow {
   position: absolute;
-  inset: 8% -6% -8% 6%;
-  border-radius: 20px;
+  inset: -10px;
+  border-radius: 24px;
   background: var(--logo-gradient);
-  opacity: 0.18;
-  filter: blur(18px);
+  opacity: 0.2;
+  filter: blur(20px);
   z-index: 0;
+  pointer-events: none;
 }
 
 .home-about-image {
@@ -475,7 +478,7 @@
 
   .home-about-image-wrap {
     max-width: 100%;
-    margin-left: 0;
+    margin-inline: auto;
   }
 
   .home-stats {
@@ -484,13 +487,6 @@
 }
 
 @media (max-width: 640px) {
-  .home-about-text {
-    width: 100vw;
-    margin-left: calc(50% - 50vw);
-    padding: 0 1rem;
-    box-sizing: border-box;
-  }
-
   .home-stat-card {
     padding: 1rem 0.75rem;
   }
